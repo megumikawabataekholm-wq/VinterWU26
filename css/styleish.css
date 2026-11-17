@@ -1,0 +1,14 @@
+body {
+    background-color:  rgba(240, 252, 252);
+    display: grid;
+    width: 100vw;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 0.5fr 1fr 1fr 1fr;
+    gap: 3px;
+    grid-template-areas: 
+    'he he he he'
+    'se se se se'
+    'se2 se2 se2 as'
+    'ft ft ft ft'
+    ;
+}
