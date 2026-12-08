@@ -6,34 +6,40 @@
 header{
     background-color: rgba(244, 80, 151, 1);
     margin: 5px;
-    padding: 4px;
+    padding: 10px;
     border-radius: 5px;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    justify-self: center;
+    color: #332229;
 }
 
 body{
-    background-color: rgba(240, 252, 252);
+    background-color: #51DBF5;
 }
 
 section{
     display: flex;
-    background-color: rgba(240, 252, 252);
+    background-color: #51DBF5;
     justify-content: center;
 }
 
 .card{
     display: flex;
-    background-color:greenyellow;
-    justify-content: center;
+    flex-direction: column;
+    background-color: rgba(244, 80, 151, 1);
+    margin: 5px;
     width: 400px;
     height: 250px;
-    margin: 5px;
-    padding: 5px;
     border-radius: 10px;
 }
 
-.card-image{
+.card-image {
     background-color: blueviolet;
-    height: 150px;
+    height: 125px;
+    width: 100%;
+    border-radius: 10px 10px 0 0;
 }
 
 .person-1{
@@ -64,5 +70,7 @@ section{
     background-color: rgba(244, 80, 151, 1);
     border-radius: 5px;
     margin: 5px;
-    padding: 4px;
+    padding: 10px;
 }
+
+/*rgba(240, 252, 252)
