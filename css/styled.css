@@ -1,5 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-radius: 3px;
+}
+
+
 body{
-    
+    background-color:  #51DBF5;
+    display: grid;
+    width: 200vh;
+    grid-template-areas: 
+    'he he'
+    'nav nav'
+    'se se2'
+    'se3 se4'
+    'ft ft'
+    ;
+    margin: 3px;
+    padding: 5px;
+}
+
+header{
+    display: flex;
+    grid-area: he;
+    background-color: rgba(244, 80, 151, 1);
+    margin: 3px;
+    padding: 5px;
+    width: 50%;
+    justify-self: center;
+    justify-content: center;
+}
+
+nav{
+    grid-area: nav;
+    background-color: rgba(244, 80, 151, 1);
+    margin: 3px;
+    padding: 5px;
+}
+
+section{
+    grid-area: se;
+    background-color: rgba(244, 80, 151, 1);
+    margin: 3px;
+    padding: 5px;
+}
+
+.section2{
+    grid-area: se2;
+    background-color: rgba(244, 80, 151, 1);
+    margin: 3px;
+    padding: 5px;
+}
+
+.section3{
+    grid-area: se3;
+    background-color: rgba(244, 80, 151, 1);
+    margin: 3px;
+    padding: 5px;
+}
+
+.section4{
+    grid-area: se4;
+    background-color: rgba(244, 80, 151, 1);
+    margin: 3px;
+    padding: 5px;
 }
 
 
